@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>神秘塔罗牌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+  <div class="container">
+    <h1 class="title">🔮 神秘塔罗牌</h1>
+    <p class="subtitle">选择你想要的占卜方式，聆听命运的指引</p>
+    
+    <div class="mode-selector" id="modeSelector">
+      <button class="mode-btn active" data-mode="1" onclick="setMode(1)">
+        <span class="mode-icon">🃏</span>
+        <span class="mode-name">单牌占卜</span>
+        <span class="mode-desc">抽取一张牌，获得今日指引</span>
+      </button>
+      <button class="mode-btn" data-mode="3" onclick="setMode(3)">
+        <span class="mode-icon">🌙</span>
+        <span class="mode-name">三牌阵</span>
+        <span class="mode-desc">过去 · 现在 · 未来</span>
+      </button>
+      <button class="mode-btn" data-mode="5" onclick="setMode(5)">
+        <span class="mode-icon">⭐</span>
+        <span class="mode-name">五牌阵</span>
+        <span class="mode-desc">深度解读你的处境</span>
+      </button>
+    </div>
+
+    <div class="draw-area">
+      <button class="draw-btn" id="drawBtn" onclick="drawCards()">
+        <span class="draw-icon">✨</span>
+        <span>开始占卜</span>
+      </button>
+    </div>
+
+    <div class="cards-area" id="cardsArea"></div>
+    
+    <div class="reading-area" id="readingArea"></div>
+
+    <button class="reset-btn" id="resetBtn" onclick="resetGame()" style="display:none">
+      🔄 重新占卜
+    </button>
+  </div>
+  <script src="tarot.js"></script>
+</body>
+</html>
